@@ -1,0 +1,49 @@
+# Python環境関連
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# データファイル（サイズが大きい場合）
+*.csv
+*.xlsx
+*.xls
+
+# 画像・出力ファイル（必要に応じてコメントアウト）
+# *.png
+# *.jpg
+# *.pdf
+
+# OS関連
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEファイル
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 一時ファイル
+*.tmp
+*.temp
+*.log
+
+# Windows関連
+*.lnk
+
+# 1_BridgeDataExampleフォルダ（データサンプル）
+1_BridgeDataExample/
